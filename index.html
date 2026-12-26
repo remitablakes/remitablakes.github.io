@@ -125,6 +125,17 @@
   .hero-points{display:flex;flex-wrap:wrap;gap:10px 28px;padding:0;margin:0;list-style:none}
   .hero-points li{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--ink-soft)}
   .hero-points svg{width:16px;height:16px;color:var(--accent);flex:none}
+  .hero-socials{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+  .hero-socials p{font-size:14px;font-weight:650;color:var(--muted);margin:0 0 14px}
+  .social-pills{display:flex;flex-wrap:wrap;gap:10px}
+  .social-pills a{
+    display:inline-flex;align-items:center;gap:9px;min-height:44px;
+    padding:10px 17px;border:1px solid var(--line);border-radius:999px;
+    font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;
+    transition:border-color .18s ease,background .18s ease;
+  }
+  .social-pills a:hover{border-color:var(--accent);background:var(--accent-soft)}
+  .social-pills svg{width:18px;height:18px;color:var(--accent);flex:none}
 
   /* Manuscript sample card */
   .manuscript{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:38px 40px 32px}
@@ -304,7 +315,12 @@
   }
   .social-links a:hover{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
   .social-links strong{display:block;font-size:16.5px;line-height:1.3}
-  .social-links span{display:block;font-size:14px;color:var(--on-deep-soft)}
+  .social-links .social-main{display:flex;align-items:center;gap:16px;min-width:0}
+  .social-links .social-copy span{display:block;font-size:14px;color:var(--on-deep-soft)}
+  .social-links .social-icon{
+    width:44px;height:44px;flex:none;display:grid;place-items:center;
+    border:1px solid rgba(255,255,255,.28);border-radius:50%;
+  }
   .social-links svg{width:20px;height:20px;color:#a8c8dc;flex:none}
   form{display:grid;gap:16px}
   label{font-size:14.5px;font-weight:600;display:grid;gap:8px}
@@ -387,6 +403,23 @@
             Written in your voice
           </li>
         </ul>
+        <div class="hero-socials">
+          <p>Find me online</p>
+          <div class="social-pills">
+            <a href="https://web.facebook.com/profile.php?id=61596680345432" target="_blank" rel="noopener" aria-label="Remita Blakes on Facebook (opens in a new tab)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              Facebook
+            </a>
+            <a href="https://www.linkedin.com/in/remita-blakes-2162b4458/" target="_blank" rel="noopener" aria-label="Remita Blakes on LinkedIn (opens in a new tab)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/remitablakes" target="_blank" rel="noopener" aria-label="Remita Blakes on GitHub (opens in a new tab)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
       </div>
 
       <div class="manuscript">
@@ -651,18 +684,31 @@
       <div class="contact-grid">
         <div class="contact-card">
           <h3>Reach me directly</h3>
-          <p>Email is the fastest way to start. LinkedIn and Facebook work too.</p>
+          <p>Email is the fastest way to start. You can also find me on Facebook, LinkedIn and GitHub.</p>
           <div class="email-line">
             <a href="mailto:remitablakes@gmail.com">remitablakes@gmail.com</a>
             <button type="button" class="copy-btn" id="copy-email">Copy email</button>
           </div>
           <div class="social-links">
-            <a href="https://www.linkedin.com/in/remita-blakes-2162b4458/" target="_blank" rel="noopener">
-              <span><strong>LinkedIn</strong><span>Connect and message me there</span></span>
+            <a href="https://web.facebook.com/profile.php?id=61596680345432" target="_blank" rel="noopener" aria-label="Remita Blakes on Facebook (opens in a new tab)">
+              <span class="social-main">
+                <span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+                <span class="social-copy"><strong>Facebook</strong><span>Find me and send a message</span></span>
+              </span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
             </a>
-            <a href="https://web.facebook.com/profile.php?id=61596680345432" target="_blank" rel="noopener">
-              <span><strong>Facebook</strong><span>Find me and send a message</span></span>
+            <a href="https://www.linkedin.com/in/remita-blakes-2162b4458/" target="_blank" rel="noopener" aria-label="Remita Blakes on LinkedIn (opens in a new tab)">
+              <span class="social-main">
+                <span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></span>
+                <span class="social-copy"><strong>LinkedIn</strong><span>Connect and message me there</span></span>
+              </span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+            <a href="https://github.com/remitablakes" target="_blank" rel="noopener" aria-label="Remita Blakes on GitHub (opens in a new tab)">
+              <span class="social-main">
+                <span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></span>
+                <span class="social-copy"><strong>GitHub</strong><span>See my GitHub profile</span></span>
+              </span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
             </a>
           </div>
@@ -708,8 +754,9 @@
       <a href="#process">How it works</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
-      <a href="https://www.linkedin.com/in/remita-blakes-2162b4458/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://web.facebook.com/profile.php?id=61596680345432" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.linkedin.com/in/remita-blakes-2162b4458/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/remitablakes" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </div>
 </footer>
