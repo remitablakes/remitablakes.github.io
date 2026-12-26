@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Remita Blakes is a ghostwriter, editor and proofreader, article writer and content writer for coaches, consultants and busy professionals." />
+<link rel="icon" href="data:," />
+<title>Remita Blakes Writing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --surface:#ffffff;
+    --surface-2:#f4f6f8;
+    --ink:#16202b;
+    --ink-soft:#3f4c5a;
+    --muted:#5f6b78;
+    --line:#dde3e8;
+    --accent:#1d4e6b;
+    --accent-strong:#153c54;
+    --accent-soft:#e9f0f5;
+    --deep:#14344d;
+    --deep-2:#1a425f;
+    --on-deep:#ffffff;
+    --on-deep-soft:#c9d8e2;
+    --shadow:0 12px 32px rgba(22,32,43,.08);
+    --radius:12px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0f151b;
+      --surface:#161e27;
+      --surface-2:#131b23;
+      --ink:#edf2f6;
+      --ink-soft:#c3ced8;
+      --muted:#9aa8b5;
+      --line:#2a3642;
+      --accent:#8fc0dc;
+      --accent-strong:#b3d4ea;
+      --accent-soft:#1c2f3e;
+      --deep:#0c2233;
+      --deep-2:#123048;
+      --on-deep:#ffffff;
+      --on-deep-soft:#c9d8e2;
+      --shadow:0 12px 32px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none !important;animation:none !important}
+  }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.65;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  button,input,select,textarea{font:inherit}
+  button,[role="button"],select,summary{min-height:40px}
+  .wrap{width:min(1120px,100% - 48px);margin-inline:auto}
+  .serif{font-family:"Newsreader",Georgia,serif}
+  h1,h2,h3{text-wrap:balance}
+  h1 em,h2 em{font-style:normal}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+  .brand-mark{
+    width:42px;height:42px;border-radius:9px;flex:none;display:grid;place-items:center;
+    background:var(--accent);color:#fff;font-size:15px;font-weight:700;letter-spacing:.03em;
+  }
+  @media (prefers-color-scheme: dark){.brand-mark{color:#0c2233}}
+  .brand-text{line-height:1.25}
+  .brand-text strong{display:block;font-size:16px;font-weight:650}
+  .brand-text span{display:block;font-size:13.5px;color:var(--muted)}
+  .nav-links{display:flex;align-items:center;gap:4px}
+  .nav-links a{
+    text-decoration:none;font-size:15px;font-weight:500;color:var(--ink-soft);
+    padding:10px 12px;border-radius:8px;min-height:40px;display:inline-flex;align-items:center;
+  }
+  .nav-links a:hover{color:var(--ink);background:var(--surface-2)}
+  .nav-links a.nav-cta{background:var(--accent);color:#fff;padding-inline:18px;font-weight:600;margin-left:8px}
+  .nav-links a.nav-cta:hover{background:var(--accent-strong);color:#fff}
+  @media (prefers-color-scheme: dark){
+    .nav-links a.nav-cta{color:#0c2233}
+    .nav-links a.nav-cta:hover{color:#0c2233}
+  }
+  @media (max-width:820px){
+    .nav{flex-wrap:wrap;padding:14px 0 10px;gap:6px}
+    .nav-links{order:2;width:100%;flex-wrap:wrap}
+    .nav-links a{white-space:nowrap;padding:9px 10px}
+    .nav-links a.nav-cta{margin-left:0}
+  }
+
+  /* Hero */
+  .hero{padding:88px 0 96px;border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
+  .eyebrow{font-size:15px;font-weight:650;color:var(--accent);margin:0 0 16px}
+  h1{
+    font-family:"Newsreader",Georgia,serif;font-weight:550;
+    font-size:clamp(40px,5.2vw,58px);line-height:1.12;letter-spacing:-.01em;margin:0 0 22px;
+  }
+  .lede{font-size:19px;line-height:1.65;color:var(--ink-soft);max-width:33em;margin:0 0 32px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:36px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:50px;padding:12px 24px;border-radius:9px;
+    font-weight:600;font-size:16px;text-decoration:none;border:1px solid transparent;
+    cursor:pointer;transition:background .18s ease,border-color .18s ease;
+  }
+  .btn-primary,.btn-accent{background:var(--accent);color:#fff}
+  .btn-primary:hover,.btn-accent:hover{background:var(--accent-strong)}
+  @media (prefers-color-scheme: dark){.btn-primary,.btn-accent{color:#0c2233}}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--muted);background:var(--surface-2)}
+  .btn svg{width:18px;height:18px;flex:none}
+  .hero-points{display:flex;flex-wrap:wrap;gap:10px 28px;padding:0;margin:0;list-style:none}
+  .hero-points li{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--ink-soft)}
+  .hero-points svg{width:16px;height:16px;color:var(--accent);flex:none}
+
+  /* Manuscript sample card */
+  .manuscript{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:38px 40px 32px}
+  .page-back,.page-mid{display:none}
+  .page-front .chapter{font-size:14px;font-weight:650;color:var(--muted);margin:0 0 10px}
+  .hero-sample-tag,.sample-tag{
+    display:inline-block;font-size:13px;font-weight:650;color:var(--accent-strong);
+    background:var(--accent-soft);border-radius:999px;padding:5px 13px;margin-bottom:22px;
+  }
+  .page-front h2{font-family:"Newsreader",Georgia,serif;font-weight:550;font-size:31px;line-height:1.2;margin:0 0 16px}
+  .page-front p{font-size:17px;line-height:1.65;color:var(--ink-soft);margin:0 0 14px}
+  .hand-note{font-weight:600;color:var(--ink);border-top:1px solid var(--line);padding-top:18px;margin-top:22px}
+  .byline-chip{margin-top:24px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:16px 20px}
+  .byline-chip strong{display:block;font-size:16px}
+  .byline-chip span{display:block;font-size:14.5px;color:var(--muted);margin-top:2px;line-height:1.5}
+  @media (max-width:920px){
+    .hero{padding:56px 0 64px}
+    .hero-grid{grid-template-columns:1fr;gap:48px}
+    .manuscript{max-width:600px;width:100%}
+  }
+  @media (max-width:520px){
+    .wrap{width:calc(100% - 36px)}
+    .manuscript{padding:28px 24px 24px}
+    .page-front h2{font-size:27px}
+    .hero-actions .btn{flex:1 1 auto}
+  }
+
+  /* Sections */
+  section{padding:88px 0}
+  .section-head{max-width:700px;margin-bottom:48px}
+  .section-head h2{
+    font-family:"Newsreader",Georgia,serif;font-weight:550;
+    font-size:clamp(31px,4vw,42px);line-height:1.16;letter-spacing:-.01em;margin:0 0 14px;
+  }
+  .section-head p{color:var(--ink-soft);font-size:17.5px;margin:0}
+  @media (max-width:640px){section{padding:60px 0}.section-head{margin-bottom:36px}}
+
+  /* Starting point selector */
+  .starter{background:var(--surface-2);border-bottom:1px solid var(--line)}
+  .starter-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+  .choice-list{display:grid;gap:12px}
+  .choice{
+    text-align:left;width:100%;cursor:pointer;background:var(--surface);color:var(--ink);
+    border:1px solid var(--line);border-radius:10px;padding:20px 22px;
+    transition:border-color .18s ease,background .18s ease;
+  }
+  .choice strong{display:block;font-size:17px;margin-bottom:3px}
+  .choice span{display:block;font-size:15px;color:var(--muted);line-height:1.55}
+  .choice:hover{border-color:var(--muted)}
+  .choice[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+  .starter-result{
+    background:var(--surface);border:1px solid var(--line);border-radius:10px;
+    padding:32px;display:flex;flex-direction:column;
+  }
+  .starter-result .result-label{font-size:14px;font-weight:650;color:var(--accent);margin:0 0 12px}
+  .starter-result h3{font-family:"Newsreader",Georgia,serif;font-weight:550;font-size:29px;line-height:1.2;margin:0 0 12px}
+  .starter-result p{color:var(--ink-soft);margin:0 0 26px}
+  .starter-result .btn{align-self:flex-start;margin-top:auto}
+  @media (max-width:860px){.starter-grid{grid-template-columns:1fr}}
+
+  /* Services */
+  .service-row{
+    display:grid;grid-template-columns:56px 1fr 1.15fr;gap:32px;
+    padding:36px 0;border-top:1px solid var(--line);align-items:start;
+  }
+  .service-row:last-child{border-bottom:1px solid var(--line)}
+  .service-num{font-size:15px;font-weight:650;color:var(--muted);padding-top:7px}
+  .service-row h3{font-family:"Newsreader",Georgia,serif;font-weight:550;font-size:27px;line-height:1.2;margin:0 0 6px}
+  .service-row .who{color:var(--muted);font-size:15px;margin:0}
+  .service-row .desc{color:var(--ink-soft);margin:0 0 18px}
+  .deliverables{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+  .deliverables li{
+    font-size:13.5px;font-weight:600;color:var(--ink-soft);
+    background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:6px 13px;
+  }
+  @media (max-width:800px){
+    .service-row{grid-template-columns:36px 1fr;gap:14px;padding:30px 0}
+    .service-body{grid-column:2}
+  }
+
+  /* Process */
+  .process{background:var(--surface-2);border-block:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:36px}
+  .step{border-top:2px solid var(--accent);padding-top:22px}
+  .step-num{font-size:15px;font-weight:700;color:var(--accent);margin-bottom:12px}
+  .step h3{font-size:18px;margin:0 0 8px;line-height:1.35}
+  .step p{color:var(--ink-soft);font-size:15.5px;margin:0}
+  @media (max-width:920px){.steps{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.steps{grid-template-columns:1fr;gap:28px}}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+  .portrait{
+    border:1px solid var(--line);border-radius:var(--radius);background:var(--surface-2);color:var(--ink);
+    aspect-ratio:4/5;max-height:540px;width:100%;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+    text-align:center;padding:36px;
+  }
+  .portrait .initials{font-family:"Newsreader",Georgia,serif;font-size:80px;line-height:1;font-weight:550;color:var(--accent)}
+  .portrait .p-name{font-size:22px;font-weight:650;line-height:1.25}
+  .portrait .p-role{font-size:15px;color:var(--muted);line-height:1.6;max-width:26ch}
+  .about-copy h2{font-family:"Newsreader",Georgia,serif;font-weight:550;font-size:clamp(31px,4vw,42px);line-height:1.16;margin:0 0 18px}
+  .about-copy p{color:var(--ink-soft);margin:0 0 16px;max-width:38em}
+  .about-copy p strong{color:var(--ink)}
+  .promise{
+    margin-top:30px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;
+    padding:24px 26px;display:flex;gap:16px;align-items:flex-start;
+  }
+  .promise svg{width:24px;height:24px;color:var(--accent);flex:none;margin-top:3px}
+  .promise h3{margin:0 0 6px;font-size:17px}
+  .promise p{margin:0;font-size:15.5px}
+  @media (max-width:860px){
+    .about-grid{grid-template-columns:1fr;gap:40px}
+    .portrait{max-width:400px;aspect-ratio:5/4}
+    .portrait .initials{font-size:64px}
+  }
+
+  /* Sample */
+  .sample{background:var(--surface-2);border-block:1px solid var(--line)}
+  .sample-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .sample-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:38px 40px}
+  .sample-card h3{font-family:"Newsreader",Georgia,serif;font-weight:550;font-size:29px;line-height:1.2;margin:0 0 6px}
+  .sample-card .sample-sub{font-size:14.5px;color:var(--muted);margin:0 0 20px}
+  .sample-card blockquote{margin:0;padding:0}
+  .sample-card blockquote p{font-size:17.5px;line-height:1.65;color:var(--ink-soft);margin:0 0 14px}
+  .sample-note{color:var(--ink-soft);margin:0 0 20px}
+  .sample-note strong{color:var(--ink)}
+  @media (max-width:860px){
+    .sample-grid{grid-template-columns:1fr;gap:36px}
+    .sample-card{padding:30px 26px}
+  }
+
+  /* FAQ */
+  .faq-list{max-width:800px}
+  details{border-top:1px solid var(--line)}
+  details:last-child{border-bottom:1px solid var(--line)}
+  summary{
+    cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;
+    padding:22px 2px;font-size:17.5px;font-weight:600;line-height:1.4;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary .plus{
+    flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
+    display:grid;place-items:center;color:var(--accent);transition:transform .2s ease;
+  }
+  details[open] summary .plus{transform:rotate(45deg)}
+  details .answer{padding:0 2px 24px;color:var(--ink-soft);max-width:44em}
+  details .answer p{margin:0}
+
+  /* Contact */
+  .contact{background:var(--deep);color:var(--on-deep)}
+  .contact .eyebrow{color:#a8c8dc}
+  .contact h2{
+    font-family:"Newsreader",Georgia,serif;font-weight:550;
+    font-size:clamp(34px,4.6vw,48px);line-height:1.14;margin:0 0 16px;max-width:17em;
+  }
+  .contact .contact-lede{color:var(--on-deep-soft);font-size:18px;max-width:36em;margin:0 0 48px}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+  .contact-card{background:var(--deep-2);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:32px}
+  .contact-card h3{font-size:21px;font-weight:650;margin:0 0 8px}
+  .contact-card > p{color:var(--on-deep-soft);font-size:15.5px;margin:0 0 24px}
+  .email-line{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:26px}
+  .email-line a{
+    font-size:18px;font-weight:600;color:var(--on-deep);text-decoration:underline;
+    text-underline-offset:4px;word-break:break-all;min-height:36px;display:inline-flex;align-items:center;
+  }
+  .copy-btn{
+    background:transparent;border:1px solid rgba(255,255,255,.4);color:var(--on-deep);
+    border-radius:8px;padding:8px 16px;font-size:14px;font-weight:600;cursor:pointer;min-height:40px;
+  }
+  .copy-btn:hover{border-color:#fff}
+  .social-links{display:grid;gap:12px}
+  .social-links a{
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    text-decoration:none;border:1px solid rgba(255,255,255,.22);border-radius:10px;
+    padding:16px 20px;min-height:56px;transition:border-color .18s ease,background .18s ease;
+  }
+  .social-links a:hover{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.05)}
+  .social-links strong{display:block;font-size:16.5px;line-height:1.3}
+  .social-links span{display:block;font-size:14px;color:var(--on-deep-soft)}
+  .social-links svg{width:20px;height:20px;color:#a8c8dc;flex:none}
+  form{display:grid;gap:16px}
+  label{font-size:14.5px;font-weight:600;display:grid;gap:8px}
+  input,select,textarea{
+    width:100%;border-radius:9px;border:1px solid rgba(255,255,255,.3);
+    background:rgba(255,255,255,.07);color:var(--on-deep);
+    padding:13px 16px;font-size:16px;line-height:1.5;
+  }
+  select option{color:#16202b}
+  textarea{min-height:130px;resize:vertical}
+  input::placeholder,textarea::placeholder{color:var(--on-deep-soft)}
+  input:focus,select:focus,textarea:focus{outline:2px solid #a8c8dc;outline-offset:2px}
+  .contact .btn-accent{background:#ffffff;color:var(--deep)}
+  .contact .btn-accent:hover{background:#e9f0f5}
+  .form-note{font-size:14px;color:var(--on-deep-soft);margin:0}
+  @media (max-width:880px){.contact-grid{grid-template-columns:1fr}}
+  @media (max-width:520px){.contact-card{padding:26px 22px}}
+
+  footer{padding:36px 0 44px}
+  .footer-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px;align-items:center}
+  footer p{margin:0;font-size:14.5px;color:var(--muted)}
+  .footer-links{display:flex;flex-wrap:wrap;gap:4px}
+  .footer-links a{
+    font-size:14.5px;font-weight:500;color:var(--ink-soft);text-decoration:none;
+    padding:9px 11px;min-height:40px;display:inline-flex;align-items:center;border-radius:8px;
+  }
+  .footer-links a:hover{background:var(--surface-2);color:var(--ink)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Remita Blakes Writing, back to top">
+      <span class="brand-mark" aria-hidden="true">RB</span>
+      <span class="brand-text">
+        <strong>Remita Blakes</strong>
+        <span>Writing</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a href="#sample">Sample</a>
+      <a href="#faq">Questions</a>
+      <a class="nav-cta" href="#contact">Start a project</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Ghostwriter, editor and proofreader</p>
+        <h1>Your ideas deserve to be <em>read,</em> not just remembered.</h1>
+        <p class="lede">I help coaches, consultants and busy professionals turn voice notes, interviews, rough drafts and existing content into clear ebooks, articles and content, published under your own name and written in your voice.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            Tell me about your project
+          </a>
+          <a class="btn btn-ghost" href="#services">See what I write</a>
+        </div>
+        <ul class="hero-points">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Published under your name
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Fully confidential
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Written in your voice
+          </li>
+        </ul>
+      </div>
+
+      <div class="manuscript">
+        <div class="page page-back" aria-hidden="true"></div>
+        <div class="page page-mid" aria-hidden="true"></div>
+        <div class="page page-front">
+          <span class="hero-sample-tag">Spec sample for a fictional client</span>
+          <p class="chapter">Chapter One</p>
+          <h2>The expertise you already carry</h2>
+          <p class="drop">You have spent years helping clients solve the same problem in different rooms. That knowledge is worth more than a conversation. Shaped well, it becomes a book your next client reads before you ever meet.</p>
+          <p>This is where a ghostwriter earns her place. You bring the thinking. I bring the structure, the sentences and the steady hand that turns talk into pages.</p>
+          <p class="hand-note">Your name on the cover. Your voice on every page.</p>
+        </div>
+        <div class="byline-chip">
+          <strong>By you</strong>
+          <span>Ghostwriting stays confidential, from first call to final draft</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Starting point -->
+  <section class="starter" aria-labelledby="starter-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Start where you are</p>
+        <h2 id="starter-heading">What do you have so far?</h2>
+        <p>You do not need a finished draft to begin. Pick the closest match and see what it can become.</p>
+      </div>
+      <div class="starter-grid">
+        <div class="choice-list" role="group" aria-label="Choose your starting point">
+          <button type="button" class="choice" data-start="voice" aria-pressed="true">
+            <strong>Voice notes and talk</strong>
+            <span>You can explain it out loud, but sitting down to write never happens</span>
+          </button>
+          <button type="button" class="choice" data-start="draft" aria-pressed="false">
+            <strong>A rough draft</strong>
+            <span>Pages exist, but the structure and sentences need real work</span>
+          </button>
+          <button type="button" class="choice" data-start="content" aria-pressed="false">
+            <strong>Existing content</strong>
+            <span>Posts, talks and notes are scattered across places</span>
+          </button>
+          <button type="button" class="choice" data-start="idea" aria-pressed="false">
+            <strong>Just an idea</strong>
+            <span>A topic you know well and a reader you want to reach</span>
+          </button>
+        </div>
+        <div class="starter-result" aria-live="polite">
+          <p class="result-label">What it becomes</p>
+          <h3 id="result-title">A short ebook in your voice</h3>
+          <p id="result-text">We talk it through, I shape the structure, and your spoken words become clear chapters you review and publish under your name. No blank page on your side of the desk.</p>
+          <a class="btn btn-accent" href="#contact" id="result-cta">Start with a conversation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" aria-labelledby="services-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-heading">Writing that sounds like <em>you</em> on your clearest day</h2>
+        <p>Four ways to work together, depending on what you already have and what you want to publish.</p>
+      </div>
+
+      <article class="service-row">
+        <div class="service-num" aria-hidden="true">01</div>
+        <div>
+          <h3>Ghostwriting</h3>
+          <p class="who">For coaches and consultants with a book in them</p>
+        </div>
+        <div class="service-body">
+          <p class="desc">Short ebooks and lead magnets written from your voice notes, interviews and existing material. You stay the author. I stay invisible.</p>
+          <ul class="deliverables">
+            <li>Short ebooks</li>
+            <li>Lead magnets</li>
+            <li>Guides and workbooks</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service-row">
+        <div class="service-num" aria-hidden="true">02</div>
+        <div>
+          <h3>Article writing</h3>
+          <p class="who">For professionals who want to be read regularly</p>
+        </div>
+        <div class="service-body">
+          <p class="desc">Articles that take one strong idea and carry a busy reader from the first line to a clear point worth remembering and sharing.</p>
+          <ul class="deliverables">
+            <li>Thought leadership articles</li>
+            <li>Blog articles</li>
+            <li>Newsletter pieces</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service-row">
+        <div class="service-num" aria-hidden="true">03</div>
+        <div>
+          <h3>Content writing</h3>
+          <p class="who">For busy experts who need steady, clear content</p>
+        </div>
+        <div class="service-body">
+          <p class="desc">Content that explains what you do and why it matters, in plain language your audience understands the first time they read it.</p>
+          <ul class="deliverables">
+            <li>Website content</li>
+            <li>Profile and bio writing</li>
+            <li>Educational content</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service-row">
+        <div class="service-num" aria-hidden="true">04</div>
+        <div>
+          <h3>Editing and proofreading</h3>
+          <p class="who">For writers with a draft that needs a careful hand</p>
+        </div>
+        <div class="service-body">
+          <p class="desc">A careful edit for structure, flow and clarity, then a proofread for grammar, spelling and consistency, so your draft reads as well as it thinks.</p>
+          <ul class="deliverables">
+            <li>Manuscript editing</li>
+            <li>Article editing</li>
+            <li>Final proofreading</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process" id="process" aria-labelledby="process-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="process-heading">From your head to the page, in <em>four steps</em></h2>
+        <p>A simple process built for people whose calendars are full and whose ideas are worth more than a notes app.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num" aria-hidden="true">1</div>
+          <h3>Talk, or send a rough draft</h3>
+          <p>We start with a conversation, your voice notes, or whatever draft you already have. Rough is welcome here.</p>
+        </div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true">2</div>
+          <h3>Shape the structure</h3>
+          <p>I organise your material into a clear outline, so you can see the shape of the piece before writing begins.</p>
+        </div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true">3</div>
+          <h3>Write or edit in your voice</h3>
+          <p>The draft is written to sound like you, using your words, your examples and your way of explaining things.</p>
+        </div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true">4</div>
+          <h3>Review and publish</h3>
+          <p>You review, we refine together, and the finished piece goes out under your name, ready for your readers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="wrap about-grid">
+      <div class="portrait" role="img" aria-label="Remita Blakes monogram. A photograph will be added here.">
+        <span class="initials" aria-hidden="true">RB</span>
+        <span class="p-name">Remita Blakes</span>
+        <span class="p-role">Ghostwriter, editor and proofreader</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">About</p>
+        <h2 id="about-heading">Hello, I am <em>Remita.</em></h2>
+        <p>I am a <strong>ghostwriter, editor and proofreader, article writer and content writer</strong> based in Lagos, Nigeria, working with coaches, consultants and busy professionals who have ideas but little time to write.</p>
+        <p>My clients can explain their work beautifully in conversation. What they cannot do is find quiet hours to turn that thinking into an ebook, an article or a steady stream of content. That gap is where I work.</p>
+        <p>Send me voice notes, sit for an interview, or hand me the rough draft you keep meaning to finish. I will shape it, write or edit it in your voice, and hand back work you are proud to put your name on.</p>
+        <div class="promise">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <div>
+            <h3>Confidentiality is part of the craft</h3>
+            <p>Ghostwriting is published under your name only. I do not claim, share or discuss client work without written permission. What we create together belongs to you.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sample -->
+  <section class="sample" id="sample" aria-labelledby="sample-heading">
+    <div class="wrap sample-grid">
+      <div>
+        <p class="eyebrow">A note on samples</p>
+        <h2 id="sample-heading" class="serif" style="font-weight:500;font-size:clamp(31px,4vw,42px);line-height:1.16;margin:0 0 16px">Real client work stays <em style="color:var(--accent-strong)">private.</em> So here is a spec sample instead.</h2>
+        <p class="sample-note">Because ghostwriting is confidential, I do not display client manuscripts. The excerpt beside this note is a <strong>spec sample written for a fictional client</strong>, created to show voice, structure and clarity. It is not real client work.</p>
+        <p class="sample-note">Want samples matched to your topic? Email me and tell me what you are working on, and I will share the closest fit.</p>
+        <a class="btn btn-primary" href="mailto:remitablakes@gmail.com?subject=Sample%20request">Ask for samples by email</a>
+      </div>
+      <article class="sample-card">
+        <span class="sample-tag">Spec sample for a fictional client</span>
+        <h3>The Quiet Authority</h3>
+        <p class="sample-sub">Opening excerpt from a fictional lead magnet for a business coach</p>
+        <blockquote>
+          <p>Most consultants do not have a knowledge problem. They have a translation problem. The thinking that wins clients in a meeting room never makes it onto the page, so the market only sees a fraction of what they know.</p>
+          <p>This short guide fixes that. In the next few pages you will learn how to turn one client conversation into a piece of writing that keeps working while you are busy doing the work itself.</p>
+        </blockquote>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-heading">Before you <em>write to me</em></h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Whose name goes on the finished work?
+            <span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="answer"><p>Yours, and only yours. Ghostwritten ebooks, articles and content are published under your name. I do not claim or share client work without written permission.</p></div>
+        </details>
+        <details>
+          <summary>What if I only have an idea and no draft?
+            <span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="answer"><p>That is a fine place to start. We talk through the idea, agree on the reader and the shape of the piece, and I build the structure from there. Voice notes and interviews work well if writing feels slow.</p></div>
+        </details>
+        <details>
+          <summary>How do you capture my voice?
+            <span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="answer"><p>From your own words. I work from your voice notes, interviews, rough drafts and existing content, and I keep your examples and your way of explaining things at the centre of the draft. You review everything before it is final.</p></div>
+        </details>
+        <details>
+          <summary>Can you edit something I have already written?
+            <span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="answer"><p>Yes. Editing and proofreading are core services here. Send the draft and tell me where it will be published, and I will edit for structure, flow and clarity, then proofread for grammar, spelling and consistency.</p></div>
+        </details>
+        <details>
+          <summary>How do we begin?
+            <span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="answer"><p>Email me at remitablakes@gmail.com or message me on LinkedIn or Facebook. Tell me what you want to publish, what you already have, and when you hope to share it. We will take it from there.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-heading">Have an ebook, article or draft <em>waiting on you?</em></h2>
+      <p class="contact-lede">Tell me what you want to publish and what you already have. A few honest lines are enough to start the conversation.</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Reach me directly</h3>
+          <p>Email is the fastest way to start. LinkedIn and Facebook work too.</p>
+          <div class="email-line">
+            <a href="mailto:remitablakes@gmail.com">remitablakes@gmail.com</a>
+            <button type="button" class="copy-btn" id="copy-email">Copy email</button>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/remita-blakes-2162b4458/" target="_blank" rel="noopener">
+              <span><strong>LinkedIn</strong><span>Connect and message me there</span></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+            <a href="https://web.facebook.com/profile.php?id=61596680345432" target="_blank" rel="noopener">
+              <span><strong>Facebook</strong><span>Find me and send a message</span></span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Start your message</h3>
+          <p>Fill this in and it opens in your email app, ready to send to me.</p>
+          <form id="contact-form">
+            <label>
+              Your name
+              <input type="text" id="field-name" name="name" placeholder="Your name" autocomplete="name">
+            </label>
+            <label>
+              What are you working on?
+              <select id="field-project" name="project">
+                <option>Ghostwriting for a short ebook or lead magnet</option>
+                <option>Article writing</option>
+                <option>Content writing</option>
+                <option>Editing and proofreading</option>
+                <option>Not sure yet</option>
+              </select>
+            </label>
+            <label>
+              A few lines about your project
+              <textarea id="field-message" name="message" placeholder="What do you want to publish, what do you already have, and when do you hope to share it?"></textarea>
+            </label>
+            <button type="submit" class="btn btn-accent">Open in my email app</button>
+            <p class="form-note">Nothing is sent from this page. Your email app opens with the message ready, and you press send.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <p>Remita Blakes Writing, Lagos, Nigeria</p>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.linkedin.com/in/remita-blakes-2162b4458/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://web.facebook.com/profile.php?id=61596680345432" target="_blank" rel="noopener">Facebook</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var results = {
+      voice: {
+        title: "A short ebook in your voice",
+        text: "We talk it through, I shape the structure, and your spoken words become clear chapters you review and publish under your name. No blank page on your side of the desk.",
+        cta: "Start with a conversation"
+      },
+      draft: {
+        title: "A draft that reads as well as it thinks",
+        text: "I edit for structure, flow and clarity, then proofread for grammar, spelling and consistency. Your argument stays yours. The reading gets easier.",
+        cta: "Send me your draft"
+      },
+      content: {
+        title: "One clear piece from many scattered ones",
+        text: "Posts, talks and notes are gathered, sorted and rewritten into an ebook, article or lead magnet with one clear thread running through it.",
+        cta: "Gather my content"
+      },
+      idea: {
+        title: "A shaped outline, then a finished piece",
+        text: "We define the reader and the promise of the piece, agree on a structure, and build it step by step from your knowledge and examples.",
+        cta: "Shape my idea"
+      }
+    };
+
+    var choices = document.querySelectorAll(".choice");
+    var title = document.getElementById("result-title");
+    var text = document.getElementById("result-text");
+    var cta = document.getElementById("result-cta");
+
+    choices.forEach(function (choice) {
+      choice.addEventListener("click", function () {
+        choices.forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+        choice.setAttribute("aria-pressed", "true");
+        var result = results[choice.getAttribute("data-start")];
+        if (!result) return;
+        title.textContent = result.title;
+        text.textContent = result.text;
+        cta.textContent = result.cta;
+      });
+    });
+
+    function openMail(href) {
+      var link = document.createElement("a");
+      link.href = href;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    }
+
+    var copyBtn = document.getElementById("copy-email");
+    copyBtn.addEventListener("click", function () {
+      var email = "remitablakes@gmail.com";
+      function done() {
+        copyBtn.textContent = "Copied";
+        setTimeout(function () { copyBtn.textContent = "Copy email"; }, 2200);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(done, function () {
+          openMail("mailto:" + email);
+        });
+      } else {
+        openMail("mailto:" + email);
+      }
+    });
+
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      var name = document.getElementById("field-name").value.trim();
+      var project = document.getElementById("field-project").value;
+      var message = document.getElementById("field-message").value.trim();
+      var subject = "Writing project enquiry";
+      if (name) subject += " from " + name;
+      var bodyLines = [];
+      bodyLines.push("Hello Remita,");
+      bodyLines.push("");
+      bodyLines.push("I am interested in: " + project);
+      bodyLines.push("");
+      if (message) {
+        bodyLines.push(message);
+        bodyLines.push("");
+      }
+      if (name) bodyLines.push(name);
+      var href = "mailto:remitablakes@gmail.com"
+        + "?subject=" + encodeURIComponent(subject)
+        + "&body=" + encodeURIComponent(bodyLines.join("\n"));
+      openMail(href);
+    });
+  })();
+</script>
+</body>
+</html>
